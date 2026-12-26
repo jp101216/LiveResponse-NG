@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Changed
+
+- **Dependencies.** wasmtime (used by YARA-X in the sidecar) 48.0.9 → 48.0.12
+  for 17 advisories published in December 2026 (RUSTSEC-2026-0633 to -0643,
+  -0646 to -0648 and -0691 to -0693), and serde_json 1.0.154 → 1.0.157 for
+  RUSTSEC-2026-0649, -0650 and -0659. All were published after 0.23.0 and
+  were failing the CI audit.
+
 ## 0.23.0
 
 Watch mode on Linux. `-watch` now records on Linux as root, with the same

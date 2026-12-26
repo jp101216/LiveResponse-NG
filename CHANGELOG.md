@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.23.1
+
+Security updates to two of the sidecar's dependencies. No change to what the
+agent collects or detects; report schema remains 1.2.
+
 ### Changed
 
 - **Dependencies.** wasmtime (used by YARA-X in the sidecar) 48.0.9 → 48.0.12

@@ -2084,3 +2084,7 @@ philosophy, rebuilt as a portable compiled agent with structured output and the
 AI-aware modules. MIT licensed; see [`LICENSE`](LICENSE). The bundled
 vulnerable-driver dataset comes from [LOLDrivers](https://www.loldrivers.io)
 under the Apache License 2.0; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+---
+
+Part of [Sector 0 Cyber](https://sector0cyber.com)
